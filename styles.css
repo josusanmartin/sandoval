@@ -193,7 +193,7 @@ nav a.is-current { color: var(--ink); }
   position: absolute; inset: 0;
   background-image:
     linear-gradient(180deg, rgba(26, 31, 43, 0.15) 0%, rgba(26, 31, 43, 0.55) 100%),
-    url('hero-image.png?v=3');
+    url('hero-image.webp');
   background-size: cover; background-position: center;
 }
 .hero-image::after { content: ''; position: absolute; inset: 24px; border: 1px solid rgba(245, 242, 235, 0.18); pointer-events: none; }
@@ -605,6 +605,9 @@ nav a.is-current { color: var(--ink); }
 .blog-card:nth-child(2n) { padding: 50px 0 50px 50px; border-right: none; }
 .blog-card:nth-child(n+3) { border-top: 1px solid var(--rule); }
 .blog-card:hover { background: var(--paper); }
+.blog-card.is-static { cursor: default; }
+.blog-card.is-static:hover { background: transparent; }
+.blog-card.is-static:hover h3 { color: inherit; }
 .blog-card .meta {
   display: flex; gap: 16px; align-items: center;
   font-size: 10.5px; letter-spacing: 0.26em; text-transform: uppercase;
@@ -779,6 +782,7 @@ nav a.is-current { color: var(--ink); }
   letter-spacing: 0.005em;
 }
 .article-body p strong { color: var(--ink); font-weight: 600; }
+.article-body a { color: var(--burgundy); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .article-body p:first-of-type::first-letter {
   font-family: 'Cormorant Garamond', serif;
   font-weight: 500;
