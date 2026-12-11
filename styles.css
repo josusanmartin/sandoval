@@ -1213,7 +1213,8 @@ footer.site-footer { background: #14171F; color: rgba(245, 242, 235, 0.6); paddi
 .team-card.compact { grid-template-columns: 90px 1fr; gap: 22px; padding: 20px; }
 .team-card.compact .team-photo .initials { font-size: 26px; }
 .team-card.compact .team-info h3 { font-size: 24px; line-height: 1.2; }
-.team-card.compact .team-info .role { margin-bottom: 0; }
+.team-card.compact .team-info .role { margin-bottom: 8px; }
+.team-card.compact .team-info .more { font-size: 11px; }
 .article-hero .meta-row a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--gold); }
 .team-card { display: grid; grid-template-columns: 200px 1fr; gap: 36px; align-items: center; text-decoration: none; color: inherit; border: 1px solid var(--rule); padding: 28px; background: var(--ivory); transition: border-color 0.3s; }
 .team-card:hover { border-color: var(--gold); }
