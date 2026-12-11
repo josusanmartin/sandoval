@@ -1191,3 +1191,29 @@ footer.site-footer { background: #14171F; color: rgba(245, 242, 235, 0.6); paddi
 
 .reveal { opacity: 0; transform: translateY(20px); transition: opacity 1s ease, transform 1s ease; }
 .reveal.in-view { opacity: 1; transform: translateY(0); }
+
+/* ───────── PERFIL Y EQUIPO ───────── */
+.about-visual.portrait .photo { background: var(--ink); display: grid; place-items: center; filter: none; }
+.portrait .initials, .team-photo .initials { font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--gold-soft); letter-spacing: 0.12em; }
+.portrait .initials { font-size: 96px; }
+.credentials { margin: 32px 0 8px; padding-top: 24px; border-top: 1px solid var(--rule); }
+.credentials h3 { font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 16px; font-family: 'Inter', sans-serif; }
+.credentials ul { list-style: none; padding: 0; margin: 0; }
+.credentials li { padding: 12px 0; border-bottom: 1px solid var(--rule); display: flex; flex-direction: column; gap: 4px; }
+.credentials li strong { font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 500; color: var(--ink); }
+.credentials li span { font-size: 14px; color: var(--ink-soft); }
+.team { background: var(--paper); padding-bottom: 110px; }
+.team-grid { display: grid; grid-template-columns: minmax(0, 720px); justify-content: center; }
+.team-card { display: grid; grid-template-columns: 200px 1fr; gap: 36px; align-items: center; text-decoration: none; color: inherit; border: 1px solid var(--rule); padding: 28px; background: var(--ivory); transition: border-color 0.3s; }
+.team-card:hover { border-color: var(--gold); }
+.team-photo { aspect-ratio: 4 / 5; background: var(--ink); display: grid; place-items: center; }
+.team-photo .initials { font-size: 48px; }
+.team-info h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; color: var(--ink); margin-bottom: 6px; }
+.team-info .role { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
+.team-info p { font-size: 15.5px; line-height: 1.7; color: var(--ink-soft); margin-bottom: 14px; }
+.team-info .more { font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink); }
+.team-card:hover .more { color: var(--burgundy); }
+@media (max-width: 640px) {
+  .team-card { grid-template-columns: 1fr; gap: 22px; }
+  .team-photo { max-width: 220px; }
+}
