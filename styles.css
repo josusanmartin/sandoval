@@ -1231,3 +1231,8 @@ footer.site-footer { background: #14171F; color: rgba(245, 242, 235, 0.6); paddi
   .team-grid.two { grid-template-columns: 1fr; }
   .team-card.compact { grid-template-columns: 80px 1fr; }
 }
+/* perfiles: foto fija arriba cuando la semblanza es larga */
+@media (min-width: 1089px) {
+  .about-grid:has(.portrait) { align-items: start; }
+  .about-visual.portrait { position: sticky; top: 170px; }
+}
