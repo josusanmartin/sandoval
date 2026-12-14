@@ -1205,6 +1205,9 @@ footer.site-footer { background: #14171F; color: rgba(245, 242, 235, 0.6); paddi
 .credentials li { padding: 12px 0; border-bottom: 1px solid var(--rule); display: flex; flex-direction: column; gap: 4px; }
 .credentials li strong { font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 500; color: var(--ink); }
 .credentials li span { font-size: 14px; color: var(--ink-soft); }
+.credentials li a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: var(--gold); transition: color 0.3s; }
+.credentials li a:hover, .credentials li a:focus-visible { color: var(--burgundy); }
+.credentials + .credentials { margin-top: 24px; }
 .team { background: var(--paper); padding-bottom: 110px; }
 .team-grid { display: grid; grid-template-columns: minmax(0, 720px); justify-content: center; }
 .team-grid.two { grid-template-columns: repeat(2, minmax(0, 350px)); gap: 20px; margin-top: 20px; }
