@@ -366,6 +366,15 @@ nav a.is-current { color: var(--ink); }
   font-family: 'Cormorant Garamond', serif;
 }
 
+/* grandes áreas con subáreas */
+.practice-area .pa-meta { position: sticky; top: 170px; }
+.practice-area .pa-meta .pa-lead { margin-top: 22px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-mute); line-height: 1.7; }
+.practice-area .pa-meta .pa-lead a { color: var(--burgundy); text-decoration: none; border-bottom: 1px solid var(--gold); }
+.practice-area .pa-body .subarea-block { padding: 30px 0 8px; border-top: 1px solid var(--rule); scroll-margin-top: 170px; }
+.practice-area .pa-body .subarea-block h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px; line-height: 1.2; color: var(--ink); margin-bottom: 8px; }
+.practice-area .pa-body .subarea-block > p { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 18px; color: var(--ink-soft); margin-bottom: 10px; }
+@media (max-width: 1088px) { .practice-area .pa-meta { position: static; } }
+
 /* ───────── PILLARS (dark formal) ───────── */
 .pillars { background: var(--ink); color: var(--ivory); padding: 130px 0; position: relative; overflow: hidden; }
 .pillars::before { content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 1px; height: 70px; background: var(--gold); opacity: 0.4; }
