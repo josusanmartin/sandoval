@@ -1249,3 +1249,22 @@ footer.site-footer { background: #14171F; color: rgba(245, 242, 235, 0.6); paddi
   .about-grid:has(.portrait) { align-items: start; }
   .about-visual.portrait { position: sticky; top: 170px; }
 }
+
+/* ───────── ACCESO AL BUSINESS DESK ───────── */
+.desk-access { background: var(--ivory); padding-bottom: 110px; }
+.desk-access-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; background: var(--paper); border: 1px solid var(--rule-strong); border-left: 3px solid var(--gold); padding: 56px 60px; }
+.desk-access h2 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(36px, 4.2vw, 54px); line-height: 1.08; letter-spacing: -0.01em; color: var(--ink); margin-top: 18px; }
+.desk-access h2 .accent { font-style: italic; color: var(--burgundy); white-space: nowrap; }
+.desk-access-body p { font-size: 17px; line-height: 1.65; color: var(--ink-soft); margin-bottom: 28px; }
+@media (max-width: 1100px) { .desk-access-grid { grid-template-columns: 1fr; gap: 24px; } }
+@media (max-width: 720px) { .desk-access { padding-bottom: 80px; } .desk-access-grid { padding: 36px 24px; } }
+
+/* Menú: nombre completo si cabe; "Business Desk" en escritorios estrechos */
+nav a { white-space: nowrap; }
+@media (min-width: 961px) {
+  header.nav nav ul { gap: 20px; }
+  header.nav nav .cta-btn { padding: 14px 18px; }
+  header.nav .logo .est { white-space: nowrap; letter-spacing: 0.18em; }
+}
+@media (min-width: 961px) and (max-width: 1279px) { .nav-full { display: none; } }
+@media (min-width: 961px) and (max-width: 1180px) { header.nav .logo .wordmark { display: none; } }
